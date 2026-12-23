@@ -1,0 +1,3 @@
+University of Mataram - Cryptography and Information Security
+Sample Confidential Document for SecureShare Prototype Verification.
+This file demonstrates authenticated hybrid encryption (AES-256-GCM + RSA-2048-OAEP + RSA-2048-PSS + SHA-256).

@@ -1,0 +1,56 @@
+{
+  "environment": {
+    "os": "Linux-6.12.105+-x86_64-with-glibc2.36",
+    "python_version": "3.11.2",
+    "cryptography_version": "38.0.4",
+    "cpu_count": 2,
+    "rsa_keygen_mean_ms": 171.55,
+    "rsa_keygen_std_ms": 83.65
+  },
+  "benchmarks": [
+    {
+      "size_label": "1 KB",
+      "size_bytes": 1024,
+      "repetitions": 20,
+      "enc_mean_ms": 0.363,
+      "enc_std_ms": 0.033,
+      "dec_mean_ms": 0.361,
+      "dec_std_ms": 0.035,
+      "enc_throughput_mbs": 2.69,
+      "dec_throughput_mbs": 2.71
+    },
+    {
+      "size_label": "100 KB",
+      "size_bytes": 102400,
+      "repetitions": 20,
+      "enc_mean_ms": 0.692,
+      "enc_std_ms": 0.174,
+      "dec_mean_ms": 0.69,
+      "dec_std_ms": 0.069,
+      "enc_throughput_mbs": 141.16,
+      "dec_throughput_mbs": 141.57
+    },
+    {
+      "size_label": "1 MB",
+      "size_bytes": 1048576,
+      "repetitions": 20,
+      "enc_mean_ms": 3.884,
+      "enc_std_ms": 1.107,
+      "dec_mean_ms": 4.666,
+      "dec_std_ms": 0.907,
+      "enc_throughput_mbs": 257.44,
+      "dec_throughput_mbs": 214.34
+    },
+    {
+      "size_label": "10 MB",
+      "size_bytes": 10485760,
+      "repetitions": 20,
+      "enc_mean_ms": 43.776,
+      "enc_std_ms": 8.89,
+      "dec_mean_ms": 54.987,
+      "dec_std_ms": 6.622,
+      "enc_throughput_mbs": 228.44,
+      "dec_throughput_mbs": 181.86
+    }
+  ]
+}

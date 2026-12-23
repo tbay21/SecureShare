@@ -1,0 +1,25 @@
+test_01_normal_round_trip_file (test_secureshare.TestSecureShare.test_01_normal_round_trip_file)
+Valid sender/recipient keys produce exact plaintext and matching SHA-256. ... ok
+test_02_key_persistence_with_passphrase (test_secureshare.TestSecureShare.test_02_key_persistence_with_passphrase)
+Encrypted PEM private key loads with correct passphrase and rejects wrong one. ... ok
+test_03_wrong_recipient_private_key_rejected (test_secureshare.TestSecureShare.test_03_wrong_recipient_private_key_rejected)
+Unauthorized recipient (Eve) cannot unwrap the AES-256 DEK. ... ok
+test_04_wrong_sender_public_key_rejected (test_secureshare.TestSecureShare.test_04_wrong_sender_public_key_rejected)
+Verifying with an imposter sender public key fails RSA-PSS check. ... ok
+test_05_ciphertext_tampering_detected (test_secureshare.TestSecureShare.test_05_ciphertext_tampering_detected)
+Flipping 1 byte in ciphertext is caught prior to decryption. ... ok
+test_06_gcm_tag_tampering_detected_even_if_resigned (test_secureshare.TestSecureShare.test_06_gcm_tag_tampering_detected_even_if_resigned)
+Flipping 1 byte in the 128-bit GCM tag fails AES-GCM authentication even if re-signed. ... ok
+test_07_signature_tampering_detected (test_secureshare.TestSecureShare.test_07_signature_tampering_detected)
+Flipping 1 byte in the RSA-PSS signature fails verification. ... ok
+test_08_metadata_aad_tampering_detected (test_secureshare.TestSecureShare.test_08_metadata_aad_tampering_detected)
+Altering filename or recipient_id in header breaks both signature and AAD. ... ok
+test_09_recipient_identity_mismatch_rejected (test_secureshare.TestSecureShare.test_09_recipient_identity_mismatch_rejected)
+Package addressed to 'charlie' is rejected when Bob enforces expected_recipient_id='bob'. ... ok
+test_10_nonce_and_ciphertext_uniqueness (test_secureshare.TestSecureShare.test_10_nonce_and_ciphertext_uniqueness)
+Encrypting identical plaintext twice yields distinct nonces, wrapped keys, and ciphertexts. ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.373s
+
+OK
